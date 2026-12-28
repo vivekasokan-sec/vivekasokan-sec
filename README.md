@@ -87,8 +87,7 @@ Recognition: Hall of Fame, NCIIPC India bug hunting (2019). Full list on [Linked
 ## What's coming in 2027
 
 - **Every month:** 3 new open-source tools and 4 field notes, plus upgrades that take today's tools to v1.0.
-- **Training programs** on Udemy: coming soon.
-- **A book** on Amazon Kindle: coming soon.
+- **Book:** [Hands-On Ethical Hacking](https://www.amazon.in/dp/B0HWLJ9F8D) — available on Amazon.
 - **A personal website:** coming soon.
 
 ## Get in touch
